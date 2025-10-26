@@ -1,0 +1,43 @@
+
+Agenda:
+    - view movies list ( pagination, sorting, filtering )
+    - show detail view of movie
+    - Add movie form
+
+- create react app
+    npx crete-react-app movies
+
+- movie into project    
+    cd movies
+
+- folders and files overview
+
+- What is component?
+    - What? Why? How?
+
+- added MoviesList component
+    - used array.map function to render movies list
+- Added Movie component
+    - use props to pass movie object into Movie component, 
+
+- overview of project folders and files
+    - 
+
+- add search functionality
+    - added Input with event handler ( onChange event)
+
+- use Hooks
+    - useState hook for state management ( Context API, Redux, Redux-Toolkit, Jotai)
+    - useCallback, useMemo hook for memorization
+
+- Task:
+    - Add Movie form
+    - add event handler to submit form
+    - console Movie form data...
+
+- Next:
+    - event-bubbling...
+    - debounce, throttling...
+    - State up-lifting...
+    - Props-driling...
+    - Context API...
